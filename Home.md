@@ -1,5 +1,5 @@
 # 目的
-Mozc for Androidのビルドで使用するlibmozc.soやpicファイルの作成。
+[Mozc for Android](https://github.com/kachaya/MozcForAndroid)のビルドで使用するlibmozc.soやpicファイルの作成。
 
 ## ビルド環境
 WSLのUbuntu 18.04
