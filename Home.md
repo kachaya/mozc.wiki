@@ -15,6 +15,7 @@ Dockerfileに書かれている手順をマニュアルで行う。
 
 以下、記述中
 * openjdk-7はopendjk-8に読み替える
+* NaCl SDK関係は不要
 
 ### ビルド
 * mozc/srcディレクトリに移動
