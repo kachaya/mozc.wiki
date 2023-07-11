@@ -14,6 +14,7 @@ WSLのUbuntu 18.04
 Dockerfileに書かれている手順をマニュアルで行う。
 
 以下、記述中
+* git clone https://github.com/kachaya/mozc.git -b android --single-branch --recursive
 * openjdk-7はopendjk-8に読み替える
 * NaCl SDK関係は不要
 * サブモジュールの更新が必要⇒ git submodule update --init
