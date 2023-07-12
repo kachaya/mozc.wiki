@@ -28,6 +28,7 @@ Dockerfileに書かれている手順をマニュアルで行う。
 ### ファイルのコピー
 | ファイル | コピー元(Ubuntu) | コピー先(Windows) |
 |:---|:---|:---|
-|libmozc.*|src/android/libs/arm64-v8a|app\src\main\jniLibs\arm64-v8a|
-|*.pic|src/out_android/Debug/gen/android/resources/res/raw|app\src\main\res\raw|
+| libmozc.* | src/android/libs/arm64-v8a | app\src\main\jniLibs\arm64-v8a |
+| *.pic | src/out_android/Debug/gen/android/resources/res/raw | app\src\main\res\raw |
+| *.java | src/android/gen_for_adt/org/mozc/android/inputmethod/japanese | app\src\main\java\org\mozc\android\inputmethod\japanese |
 
