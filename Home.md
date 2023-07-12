@@ -1,7 +1,9 @@
 # 目的
+
 [Mozc for Android](https://github.com/kachaya/MozcForAndroid)のビルドで使用するlibmozc.soやpicファイルの作成。
 
 ## ビルド環境
+
 WSLのUbuntu 18.04
 
 * ファイルのやり取りの手間を省くためWSLを使用
@@ -11,6 +13,7 @@ WSLのUbuntu 18.04
 ## ビルド方法
 
 ### 必要なファイルの準備
+
 Dockerfileに書かれている手順をマニュアルで行う。
 
 以下、記述中
@@ -20,12 +23,14 @@ Dockerfileに書かれている手順をマニュアルで行う。
 * サブモジュールの更新が必要⇒ git submodule update --init
 
 ### ビルド
+
 * mozc/srcディレクトリに移動
 * python build_mozc.py clean --target_platform=Android
 * python build_mozc.py gyp --target_platform=Android --android_arch=arm64
 * python build_mozc.py build -c Debug android/android.gyp:adt_apk_dependencies
 
-### ファイルのコピー
+## ファイルのコピー
+
 | ファイル | コピー元(Ubuntu) | コピー先(Windows) |
 |:---|:---|:---|
 | libmozc.* | src/android/libs/arm64-v8a | app\src\main\jniLibs\arm64-v8a |
